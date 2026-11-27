@@ -1,0 +1,38 @@
+[
+  {
+    "keywords": ["link", "send", "where", "buy", "kahan", "bhejo", "dm"],
+    "public_replies": [
+      "Hey @{username}, just sent the link to your DMs! 📩",
+      "Check your DM @{username} 🙌",
+      "Sent you the details in DM @{username}! ✨",
+      "@{username} Please check your message requests 📩"
+    ],
+    "private_dm": "Hi @{username}! Thanks for commenting 💛 All live gold coin & jewellery deal links are posted first in our official Broadcast Channel here: https://www.instagram.com/channel/AbZT5t2pIkr8Xrak/"
+  },
+  {
+    "keywords": ["code", "coupon", "discount", "card", "offer", "myntra", "instamart"],
+    "public_replies": [
+      "Hey @{username}, sent the offer & card details to your DM! 🔥",
+      "@{username} Check your DM for the coupon/offer breakdown 💳",
+      "Just DMed you the offer details @{username}! 🪙"
+    ],
+    "private_dm": "Hey @{username}! We share active coupon codes, bank card offers, and flash gold coin drops daily in our Broadcast Channel: https://www.instagram.com/channel/AbZT5t2pIkr8Xrak/ 🚀"
+  },
+  {
+    "keywords": ["tax", "gst", "limit", "cash", "income", "ca"],
+    "public_replies": [
+      "Great question @{username}! Sent a quick CA breakdown to your DM 📊",
+      "@{username} Check your DM for the Gold & Tax checklist! 🎓",
+      "Just DMed you the tax details @{username} ✅"
+    ],
+    "private_dm": "Hi @{username}! For more CA-verified Gold Tax rules, GST tips, and smart investment guides, join our Broadcast Channel: https://www.instagram.com/channel/AbZT5t2pIkr8Xrak/ 📊"
+  },
+  {
+    "keywords": ["pure", "purity", "fake", "scam", "hallmark", "huid", "real"],
+    "public_replies": [
+      "@{username} Always check HUID & hallmarking! Also check our 'Purity Checks' Highlight 🛡️",
+      "Hey @{username}, you can see our real purity & fire tests in the 'Purity Checks' Highlight on our profile! ✅"
+    ],
+    "private_dm": "Hi @{username}! Before buying any gold online, always verify the 6-digit HUID on the BIS Care app. Check our 'Purity Checks' Highlight & join our Broadcast Channel for verified deals: https://www.instagram.com/channel/AbZT5t2pIkr8Xrak/ 🛡️"
+  }
+]
